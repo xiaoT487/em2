@@ -69,10 +69,10 @@ const osThreadAttr_t motor_ctrl_attributes = {
   .stack_size = 512 * 4,
   .priority = (osPriority_t) osPriorityNormal5,
 };
-/* Definitions for HT10A */
-osThreadId_t HT10AHandle;
-const osThreadAttr_t HT10A_attributes = {
-  .name = "HT10A",
+/* Definitions for remote */
+osThreadId_t remoteHandle;
+const osThreadAttr_t remote_attributes = {
+  .name = "remote",
   .stack_size = 128 * 4,
   .priority = (osPriority_t) osPriorityNormal,
 };
@@ -85,7 +85,7 @@ const osThreadAttr_t HT10A_attributes = {
 void Starttask_status(void *argument);
 void StartCommunication(void *argument);
 void Startmotor_ctrl(void *argument);
-void StartHT10A(void *argument);
+void Startremote(void *argument);
 
 void MX_FREERTOS_Init(void); /* (MISRA C 2004 rule 8.1) */
 
@@ -125,8 +125,8 @@ void MX_FREERTOS_Init(void) {
   /* creation of motor_ctrl */
   motor_ctrlHandle = osThreadNew(Startmotor_ctrl, NULL, &motor_ctrl_attributes);
 
-  /* creation of HT10A */
-  HT10AHandle = osThreadNew(StartHT10A, NULL, &HT10A_attributes);
+  /* creation of remote */
+  remoteHandle = osThreadNew(Startremote, NULL, &remote_attributes);
 
   /* USER CODE BEGIN RTOS_THREADS */
   /* add threads, ... */

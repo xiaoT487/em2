@@ -15,9 +15,9 @@ void StartCommunication(void *argument)
     /* USER CODE BEGIN StartCommunication */
     static uint8_t buff[128];
     HT_10A_feedback j;
-    DT_7_feedback_prt k;
+    DR16_feedback k;
 
-    remote_type_switch(DT_7);
+    remote_type_switch(DR16);
 
     /* Infinite loop */
     for(;;)
@@ -33,9 +33,9 @@ void StartCommunication(void *argument)
             UART_send_async(uart1, buff, (uint16_t)strlen(buff));
         }
 
-        if (receive_remote_type() == DT_7)
+        if (receive_remote_type() == DR16)
         {
-            k = dt_7_feedback_prt_send();
+            k = dr16_feedback_prt_send();
 
             (void)snprintf(buff, sizeof buff,
                      "%4d,%4d,%4d,%4d,%4d,%4d,%4d,%4d,%4d,%4d,%4d,%4d,%4d\r\n",

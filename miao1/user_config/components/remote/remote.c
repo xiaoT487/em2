@@ -10,8 +10,8 @@ static remote_type remote_mode = NOT_INIT ;
 static  HT_10A_feedback_prt ht_10_a_feedback_prt;
 static  HT_10A_feedback ht_10_a_feedback;
 
-static DT_7_feedback_prt dt_7_feedback_prt;
-static DT_7_feedback dt_7_feedback;
+static DR16_feedback dr16_feedback_prt;
+static DR16_feedback dr16_feedback;
 
 
 void remote_type_switch(remote_type type)
@@ -28,7 +28,7 @@ void remote_type_switch(remote_type type)
         huart5.Init.Parity     = UART_PARITY_NONE;
         huart5.Init.StopBits   = UART_STOPBITS_2;
     }
-    if (type == DT_7 )
+    if (type == DR16 )
     {
         huart5.Init.BaudRate   = 100000;
         huart5.Init.WordLength = UART_WORDLENGTH_8B;
@@ -111,9 +111,9 @@ HT_10A_feedback ht_10a_feedback_send(void)
 }
 
 
-static DT_7_feedback_prt date_feedback2(uint8_t *feedback)
+static DR16_feedback date_feedback2(uint8_t *feedback)
 {
-    DT_7_feedback_prt raw ;
+    DR16_feedback raw ;
     raw.CH1 = (uint16_t)((feedback[0] | feedback[1] << 8) & 0x07FF) ;
     raw.CH2 = (uint16_t)((feedback[1] >>3 | feedback[2] << 5) & 0x07FF) ;
     raw.CH3 = (uint16_t)((feedback[2] >> 6 | feedback[3] << 2 | feedback[4] << 10) & 0x07FF) ;
@@ -134,13 +134,13 @@ static DT_7_feedback_prt date_feedback2(uint8_t *feedback)
     return raw ;
 }
 
-DT_7_feedback_prt dt_7_feedback_prt_send(void)
+DR16_feedback dr16_feedback_prt_send(void)
 {
-    return dt_7_feedback_prt ;
+    return dr16_feedback_prt ;
 }
 
 
-void StartHT10A(void *argument)
+void Startremote(void *argument)
 {
     /* USER CODE BEGIN StartHT10A */
     /* Infinite loop */
@@ -148,7 +148,7 @@ void StartHT10A(void *argument)
     uint8_t date2[24] = {0};
     uint8_t date3[18] = {0};
     HT_10A_feedback_prt feedback_judge;
-    DT_7_feedback_prt feedback_judge2;
+    DR16_feedback feedback_judge2;
 
     for(;;)
     {
@@ -170,15 +170,15 @@ void StartHT10A(void *argument)
             }
         }
 
-        if (remote_mode == DT_7)
+        if (remote_mode == DR16)
         {
-            if (HAL_GetTick() - rx_time > 10 && rx_time != 0)
+            if (HAL_GetTick() - rx_time > 10 && rx_time != 0 && Command_rx_GetLength(REMOTE_USE_UART ) >10)
             {
-                clear_rx_buffer(REMOTE_USE_UART);
-                while (HAL_GetTick() - rx_time > 10) osDelay(1);
                 Command_rx_ReadData(REMOTE_USE_UART , date3 , 18);
-                dt_7_feedback_prt = date_feedback2(date3);
-
+                dr16_feedback_prt = date_feedback2(date3);
+                clear_rx_buffer(REMOTE_USE_UART);
+                dr16_feedback.last_time = dr16_feedback.time;
+                dr16_feedback.time = HAL_GetTick();
             }
         }
         osDelay(1);
