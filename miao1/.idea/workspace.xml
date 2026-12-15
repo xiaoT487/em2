@@ -34,13 +34,36 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="c6be1bda-583e-4983-b534-435581a294f5" name="更改" comment="">
+      <change afterPath="$PROJECT_DIR$/../miao2/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../miao2/cfg/daplink.cfg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../miao2/cfg/stlink.cfg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../miao2/user_config/app/PID/PID.c" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../miao2/user_config/app/PID/PID.h" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../miao2/user_config/app/Task_create/Task_create.h" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../miao2/user_config/app/freeRTOS/task_status/task_status.c" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../miao2/user_config/app/freeRTOS/task_status/task_status.h" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../miao2/user_config/app/ins/ins.c" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../miao2/user_config/app/ins/ins.h" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../miao2/user_config/app/main/user_main.c" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../miao2/user_config/bsp/can/can.c" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../miao2/user_config/bsp/can/can.h" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../miao2/user_config/bsp/imu/bmi088/BMI088Middleware.c" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../miao2/user_config/bsp/imu/bmi088/BMI088Middleware.h" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../miao2/user_config/bsp/imu/bmi088/BMI088driver.c" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../miao2/user_config/bsp/imu/bmi088/BMI088driver.h" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../miao2/user_config/bsp/imu/bmi088/BMI088reg.h" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../miao2/user_config/bsp/imu/imu.c" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../miao2/user_config/bsp/imu/imu.h" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../miao2/user_config/bsp/time/time.c" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../miao2/user_config/bsp/time/time.h" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../miao2/user_config/bsp/uart/buffer.c" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../miao2/user_config/bsp/uart/uart.c" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../miao2/user_config/bsp/uart/uart.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../README.md" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Core/Src/freertos.c" beforeDir="false" afterPath="$PROJECT_DIR$/Core/Src/freertos.c" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Core/Src/usart.c" beforeDir="false" afterPath="$PROJECT_DIR$/Core/Src/usart.c" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/miao1.ioc" beforeDir="false" afterPath="$PROJECT_DIR$/miao1.ioc" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/user_config/app/freeRTOS/Communication/communication.c" beforeDir="false" afterPath="$PROJECT_DIR$/user_config/app/freeRTOS/Communication/communication.c" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/user_config/components/remote/remote.c" beforeDir="false" afterPath="$PROJECT_DIR$/user_config/components/remote/remote.c" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/user_config/components/remote/remote.h" beforeDir="false" afterPath="$PROJECT_DIR$/user_config/components/remote/remote.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/user_config/app/ins/ins.c" beforeDir="false" afterPath="$PROJECT_DIR$/user_config/app/ins/ins.c" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/user_config/bsp/usart/buffer.c" beforeDir="false" afterPath="$PROJECT_DIR$/user_config/bsp/usart/buffer.c" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/user_config/bsp/usart/uart.c" beforeDir="false" afterPath="$PROJECT_DIR$/user_config/bsp/usart/uart.c" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -55,9 +78,7 @@
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
   </component>
   <component name="HighlightingSettingsPerFile">
-    <setting file="mock://D:/study/project/em2/miao1/user_config/bsp/usart/uart.c" root0="SKIP_HIGHLIGHTING" />
-    <setting file="mock://D:/study/project/em2/miao1/user_config/bsp/usart/uart.h" root0="SKIP_HIGHLIGHTING" />
-    <setting file="mock://D:/study/project/em2/miao1/user_config/components/remote/remote.c" root0="SKIP_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/../../../cubeclt/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/lib/gcc/arm-none-eabi/14.3.1/include/stdbool.h" root0="FORCE_HIGHLIGHTING" />
   </component>
   <component name="MacroExpansionManager">
     <option name="directoryName" value="xhWc1067" />

@@ -10,7 +10,8 @@ static UART_HandleTypeDef *handle[UART_TYPE_NUM] = {
     [uart10] = &huart10,
 };
 
-__attribute__((section(".RAM_D1"), aligned(32))) static uint8_t rx_dma[UART_TYPE_NUM][RX_DMA_SIZE];
+__attribute__((section(".RAM_D1"), aligned(32)))
+static uint8_t rx_dma[UART_TYPE_NUM][RX_DMA_SIZE];
 static volatile uint8_t tx_busy[UART_TYPE_NUM];
 static volatile uint8_t tx_len[UART_TYPE_NUM];
 

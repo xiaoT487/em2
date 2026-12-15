@@ -1,0 +1,9 @@
+.idea
+build
+cmake
+Core
+Drivers
+Middlewares
+.mxproject
+CMakePresets.json
+startup_stm32h723xx.s

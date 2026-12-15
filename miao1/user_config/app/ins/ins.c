@@ -15,7 +15,7 @@
 
 /* ---------------- 可裁剪配置 ---------------- */
 
-#ifndef INS_ENABLE_CONSOLE
+#ifnde f INS_ENABLE_CONSOLE
 #define INS_ENABLE_CONSOLE 1
 #endif
 

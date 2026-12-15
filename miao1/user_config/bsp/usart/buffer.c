@@ -2,7 +2,8 @@
 
 #include "uart.h"
 
-__attribute__((section(".RAM_D1"), aligned(32))) static uint8_t tx_buffer[UART_TYPE_NUM][BUFFER_SIZE];
+__attribute__((section(".RAM_D1"), aligned(32)))
+static uint8_t tx_buffer[UART_TYPE_NUM][BUFFER_SIZE];
 static uint8_t rx_buffer[UART_TYPE_NUM][BUFFER_SIZE];
 volatile static uint8_t tx_writeindex[UART_TYPE_NUM];
 volatile static uint8_t rx_writeindex[UART_TYPE_NUM];
