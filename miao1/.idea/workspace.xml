@@ -34,26 +34,9 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="c6be1bda-583e-4983-b534-435581a294f5" name="更改" comment="">
-      <change afterPath="$PROJECT_DIR$/../miao2/user_config/app/vofa/vofa.c" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../miao2/user_config/app/vofa/vofa.h" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../miao2/user_config/components/motor/dji/dji_motor.c" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../miao2/user_config/components/motor/dji/dji_motor.h" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../miao2/user_config/components/motor/dm/dm_motor.c" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../miao2/user_config/components/motor/dm/dm_motor.h" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../miao2/user_config/components/motor/motor_send.c" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../miao2/user_config/components/remote/remote.c" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../miao2/user_config/components/remote/remote.h" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Core/Src/freertos.c" beforeDir="false" afterPath="$PROJECT_DIR$/Core/Src/freertos.c" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/miao1.ioc" beforeDir="false" afterPath="$PROJECT_DIR$/miao1.ioc" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/user_config/app/ins/ins.c" beforeDir="false" afterPath="$PROJECT_DIR$/user_config/app/ins/ins.c" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/user_config/bsp/usart/uart.c" beforeDir="false" afterPath="$PROJECT_DIR$/user_config/bsp/usart/uart.c" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/user_config/components/remote/remote.c" beforeDir="false" afterPath="$PROJECT_DIR$/user_config/components/remote/remote.c" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/user_config/components/remote/remote.h" beforeDir="false" afterPath="$PROJECT_DIR$/user_config/components/remote/remote.h" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../miao2/CMakeLists.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../miao2/CMakeLists.txt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../miao2/user_config/app/main/user_main.c" beforeDir="false" afterPath="$PROJECT_DIR$/../miao2/user_config/app/main/user_main.c" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../miao2/user_config/bsp/time/time.c" beforeDir="false" afterPath="$PROJECT_DIR$/../miao2/user_config/bsp/time/time.c" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../miao2/user_config/bsp/time/time.h" beforeDir="false" afterPath="$PROJECT_DIR$/../miao2/user_config/bsp/time/time.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../miao2/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/../miao2/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../miao2/user_config/app/vofa/vofa.c" beforeDir="false" afterPath="$PROJECT_DIR$/../miao2/user_config/app/vofa/vofa.c" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />

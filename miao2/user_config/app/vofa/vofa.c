@@ -27,21 +27,21 @@ char *vofa_getchar(uart_type device ,const char *head ,const char *tail)
                     goto GET_END;
                 }
             }
-            return "error";   // 有帧头还没等到帧尾，保留数据等下次
+            return "error";
         }
     }
 
-    if (len > 3) Command_rx_AddReadIndex(device, len - 3);   // 没帧头：丢垃圾，留3字节防半个帧头
+    if (len > 3) Command_rx_AddReadIndex(device, len - 3);
     return "error";
 
     GET_END:
 
-    static uint8_t buff[BUFFER_SIZE];   // static：不能返回局部数组
+    static uint8_t buff[BUFFER_SIZE];
 
-    Command_rx_AddReadIndex(device, free_date);   // 丢掉帧头前的垃圾
-    Command_rx_AddReadIndex(device, 4);           // 跳过帧头
-    Command_rx_ReadData(device, buff, data_len);  // 取数据（读指针自动后移）
-    Command_rx_AddReadIndex(device, 4);           // 跳过帧尾
+    Command_rx_AddReadIndex(device, free_date);
+    Command_rx_AddReadIndex(device, 4);
+    Command_rx_ReadData(device, buff, data_len);
+    Command_rx_AddReadIndex(device, 4);
     buff[data_len] = '\0';
 
     return (char*)buff;
