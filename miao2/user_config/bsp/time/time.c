@@ -21,7 +21,6 @@ void create_time_name(const char *name)
 
     memcpy(time_device[time_number].name, name, len);
     time_device[time_number].name[len] = '\0';
-    time_device[time_number].name_lenth = (uint8_t)len;
     time_device[time_number].last_time = 0;
     time_device[time_number].update_time = 0;
     time_device[time_number].interval_time = 0;

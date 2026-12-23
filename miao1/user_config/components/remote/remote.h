@@ -73,6 +73,7 @@ typedef struct
 
 void remote_type_switch(remote_type type);
 remote_type receive_remote_type(void);
+void remote_rx_callback(uint8_t *data, uint16_t size);
 HT_10A_feedback_prt ht_10a_feedback_prt_send(void);
 HT_10A_feedback ht_10a_feedback_send(void);
 DR16_feedback dr16_feedback_prt_send(void);

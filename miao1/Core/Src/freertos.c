@@ -69,13 +69,6 @@ const osThreadAttr_t motor_ctrl_attributes = {
   .stack_size = 512 * 4,
   .priority = (osPriority_t) osPriorityNormal5,
 };
-/* Definitions for remote */
-osThreadId_t remoteHandle;
-const osThreadAttr_t remote_attributes = {
-  .name = "remote",
-  .stack_size = 128 * 4,
-  .priority = (osPriority_t) osPriorityNormal,
-};
 
 /* Private function prototypes -----------------------------------------------*/
 /* USER CODE BEGIN FunctionPrototypes */
@@ -85,7 +78,6 @@ const osThreadAttr_t remote_attributes = {
 void Starttask_status(void *argument);
 void StartCommunication(void *argument);
 void Startmotor_ctrl(void *argument);
-void Startremote(void *argument);
 
 void MX_FREERTOS_Init(void); /* (MISRA C 2004 rule 8.1) */
 
@@ -124,9 +116,6 @@ void MX_FREERTOS_Init(void) {
 
   /* creation of motor_ctrl */
   motor_ctrlHandle = osThreadNew(Startmotor_ctrl, NULL, &motor_ctrl_attributes);
-
-  /* creation of remote */
-  remoteHandle = osThreadNew(Startremote, NULL, &remote_attributes);
 
   /* USER CODE BEGIN RTOS_THREADS */
   /* add threads, ... */

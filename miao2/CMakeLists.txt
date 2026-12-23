@@ -54,6 +54,15 @@ add_executable(${CMAKE_PROJECT_NAME}
         user_config/bsp/imu/imu.h
         user_config/bsp/imu/bmi088/BMI088driver.c
         user_config/bsp/imu/bmi088/BMI088Middleware.c
+        user_config/components/motor/dji/dji_motor.c
+        user_config/components/motor/dji/dji_motor.h
+        user_config/app/vofa/vofa.c
+        user_config/app/vofa/vofa.h
+        user_config/components/motor/motor_send.c
+        user_config/components/motor/dm/dm_motor.c
+        user_config/components/motor/dm/dm_motor.h
+        user_config/components/remote/remote.c
+        user_config/components/remote/remote.h
 )
 
 

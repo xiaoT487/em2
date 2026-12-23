@@ -32,6 +32,7 @@
 
 TASK_DEFINE(task_status , osPriorityNormal , 128);
 TASK_DEFINE(ins_task , osPriorityNormal , 512);
+TASK_DEFINE(motor_send , osPriorityNormal , 128);
 
 /* create Task(define) end */
 
@@ -68,6 +69,7 @@ void user_main(void *argument)
 
  TASK_START(task_status);
  TASK_START(ins_task);
+ TASK_START(motor_send);
 
  /* create Task(start) end */
 

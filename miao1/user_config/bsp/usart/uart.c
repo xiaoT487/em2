@@ -1,5 +1,6 @@
 
 #include "uart.h"
+#include "components/remote/remote.h"
 
 static UART_HandleTypeDef *handle[UART_TYPE_NUM] = {
     [uart1] = &huart1,
@@ -98,7 +99,13 @@ void HAL_UARTEx_RxEventCallback(UART_HandleTypeDef *h, uint16_t Size)
     uart_type device = UART_get_device(h);
     if (device == UART_TYPE_NUM) return;
 
-    Command_rx_Write(device, rx_dma[device], Size);
+    if (device == uart5) {
+        /* 遥控器通道：空闲中断里直接解析更新数据，不再走环形缓冲 + 任务轮询 */
+        remote_rx_callback(rx_dma[device], Size);
+    } else {
+        Command_rx_Write(device, rx_dma[device], Size);
+    }
+
     UART_receive(device);
     rx_time = HAL_GetTick();
 }

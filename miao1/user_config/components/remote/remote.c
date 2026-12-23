@@ -140,7 +140,7 @@ DR16_feedback dr16_feedback_prt_send(void)
 }
 
 
-void Startremote(void *argument)
+void StartHT10A(void *argument)
 {
     /* USER CODE BEGIN StartHT10A */
     /* Infinite loop */

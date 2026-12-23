@@ -15,8 +15,7 @@ typedef enum
 
 typedef struct
 {
-    char name[256];
-    uint8_t name_lenth;
+    char name[32];
     uint32_t last_time;
     uint32_t update_time ;
     uint32_t interval_time;
